@@ -1,6 +1,26 @@
 # Changelog
 
-## 1.3.1 (versionCode 5) - 2026-12-01
+All notable changes, newest first.
+
+SensorToolbox was written for its owner, Nikola Bozhinov, with Claude (Anthropic) as the
+coding assistant. The assistant worked in a sandbox without the Android SDK, called "the
+authoring machine" below: there it could type-check the Kotlin code against the Android API,
+run the JVM unit tests and check resources, but not run Gradle, R8 or a device. Every version
+was then built on the owner's Windows PC and tried on his phone; the "Verification" tables
+record which checks ran where, and the "Fixed" sections record what that testing found.
+
+The public repository starts at 1.3.1; the source of earlier versions was not kept.
+
+## Repository - 2026-12-01
+
+- Published on GitHub as `vislupus/SensorToolbox`, MIT licence. First release: 1.3.1.
+- The release build now writes `dist\SensorToolbox.apk` plus a versioned copy such as
+  `dist\SensorToolbox-1.3.1.apk` (previously `dist\app-release.apk`); `install-release.bat`
+  installs `dist\SensorToolbox.apk`. The Gradle root project is named `SensorToolbox`. The
+  application ID stays `com.vislupus.toolbox`, so installed copies keep updating.
+- `.gitattributes` keeps CRLF line endings for the Windows scripts on every platform.
+
+## 1.3.1 (versionCode 5) - 2026-12-01 (built and run by the owner; first public release)
 
 ### Fixed
 - Graphs: a new, higher peak could show its marker for a moment and then lose it. Each point

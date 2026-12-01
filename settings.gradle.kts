@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Toolbox"
+rootProject.name = "SensorToolbox"
 include(":app")

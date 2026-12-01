@@ -1,18 +1,18 @@
 # Size report
 
-## Current status: measured by the owner, not yet recorded here
+## Measured release sizes
 
-`build-release.bat` prints the exact bytes, MiB and SHA-256 of `dist\app-release.apk` at the
-end of every build. The authoring machine has no Android SDK, so the numbers have to be copied
-into the table below from that output; none is claimed here.
+`build-release.bat` prints the exact bytes, MiB and SHA-256 of the APK at the end of every
+build. Sizes of 1.0.0 to 1.3.0 were not written down; 1.3.1 was measured from the published
+release file.
 
 | Version | Date | Build | ABI | Bytes | MiB | Delta | Notes |
 |---|---|---|---|---|---|---|---|
-| 1.0.0 (1) | 2026-11-30 | release, R8 full mode, resource shrinking | universal (no native code) | (copy from build output) | - | baseline | 15 tools |
-| 1.1.0 (2) | 2026-11-30 | same | same | (copy from build output) | - | vs 1.0.0 | 18 tools, gauges, radars, 13 more icons, HTTP speed test |
-| 1.2.0 (3) | 2026-11-30 | same | same | (copy from build output) | - | vs 1.1.0 | redrawn graph, compass, radar and converter; no new assets |
-| 1.3.0 (4) | 2026-12-01 | same | same | (copy from build output) | - | vs 1.2.0 | 21 tools: FFT spectrum, Bluetooth, NFC, pedometer; 3 more icons |
-| 1.3.1 (5) | - | same | same | (copy from build output) | - | vs 1.3.0 | fixes only; no new assets |
+| 1.0.0 (1) | 2026-11-30 | release, R8 full mode, resource shrinking | universal (no native code) | not recorded | – | baseline | 15 tools |
+| 1.1.0 (2) | 2026-11-30 | same | same | not recorded | – | vs 1.0.0 | 18 tools, gauges, radars, 13 more icons, HTTP speed test |
+| 1.2.0 (3) | 2026-11-30 | same | same | not recorded | – | vs 1.1.0 | redrawn graph, compass, radar and converter; no new assets |
+| 1.3.0 (4) | 2026-12-01 | same | same | not recorded | – | vs 1.2.0 | 21 tools: FFT spectrum, Bluetooth, NFC, pedometer; 3 more icons |
+| 1.3.1 (5) | 2026-12-01 | same | same | 189,330 | 0.181 | – | first public release; fixes only, no new assets |
 
 Set the size budget for later versions from this baseline, then investigate any meaningful
 regression with Android Studio > Build > Analyze APK (DEX, resources, `resources.arsc`).
@@ -31,9 +31,9 @@ regression with Android Studio > Build > Analyze APK (DEX, resources, `resources
 | Metadata | `dependenciesInfo` block, Kotlin module metadata and `BuildConfig` are not packaged |
 | Storage | `SharedPreferences` only; no SQLite schema because the app keeps no records |
 
-For orientation only: the app's own code is about 8,900 lines of Kotlin in 44 files and
-compiles to roughly 0.8 MB of JVM class files before R8 and DEX conversion. The APK size
-will differ and must be measured.
+For orientation: the app's own code is about 8,900 lines of Kotlin in 44 files and compiles to
+roughly 0.8 MB of JVM class files. After R8 the 1.3.1 APK holds a 205 KB `classes.dex` and a
+59 KB `resources.arsc` (uncompressed), 189,330 bytes in total as a compressed, signed APK.
 
 ## Dependencies added
 

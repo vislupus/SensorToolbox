@@ -1,7 +1,8 @@
 @echo off
 rem One-click signed release build: just double-click. Nothing has to be configured.
 rem On the first run a release key is created automatically in the "signing" folder of this
-rem project. Result: dist\app-release.apk, copied there only after every check has passed.
+rem project. Result: dist\SensorToolbox.apk plus a versioned copy such as
+rem dist\SensorToolbox-1.3.1.apk, written only after every check has passed.
 rem For scripts: "build-release.bat /nopause".
 setlocal EnableExtensions DisableDelayedExpansion
 pushd "%~dp0" || exit /b 1
@@ -12,6 +13,8 @@ set "APK=%OUT%\app-release.apk"
 set "VERIFY=%OUT%\app-release.verify.txt"
 set "BADGING=%OUT%\app-release.badging.txt"
 set "DIGEST_FILE=signing\release-cert-sha256.txt"
+set "VERSION_FILE=%OUT%\app-release.version.txt"
+set "DIST_APK=dist\SensorToolbox.apk"
 
 call "tools\env.bat"
 if errorlevel 1 goto :fail
@@ -54,17 +57,25 @@ if not errorlevel 1 goto :hasnative
 
 if not exist "dist" mkdir "dist"
 if not exist "dist" goto :fail
-copy /y "%APK%" "dist\app-release.apk" >nul
+rem Versioned copy, e.g. dist\SensorToolbox-1.3.1.apk, for archiving or attaching to a release.
+rem Optional: if the version cannot be read, only the stable copy below is written.
+set "VERSION_NAME="
+if exist "%VERSION_FILE%" del /q "%VERSION_FILE%"
+powershell -NoProfile -Command "$m = Select-String -LiteralPath $env:BADGING -Pattern 'versionName=''([0-9A-Za-z._-]+)''' | Select-Object -First 1; if ($m) { $m.Matches[0].Groups[1].Value }" > "%VERSION_FILE%"
+if exist "%VERSION_FILE%" set /p VERSION_NAME=<"%VERSION_FILE%"
+if defined VERSION_NAME copy /y "%APK%" "dist\SensorToolbox-%VERSION_NAME%.apk" >nul
+copy /y "%APK%" "%DIST_APK%" >nul
 if errorlevel 1 goto :fail
 
 echo.
 echo ---------------------------------------------------------------
 findstr /B /L /C:"package:" "%BADGING%"
 echo ABI: universal (no native libraries)
-for %%I in ("dist\app-release.apk") do echo APK: %%~fI
-for %%I in ("dist\app-release.apk") do echo Size: %%~zI bytes
-powershell -NoProfile -Command "'Size: {0:N3} MiB' -f ((Get-Item 'dist\app-release.apk').Length / 1MB)"
-certutil -hashfile "dist\app-release.apk" SHA256
+for %%I in ("%DIST_APK%") do echo APK: %%~fI
+if defined VERSION_NAME for %%I in ("dist\SensorToolbox-%VERSION_NAME%.apk") do echo Copy: %%~fI
+for %%I in ("%DIST_APK%") do echo Size: %%~zI bytes
+powershell -NoProfile -Command "'Size: {0:N3} MiB' -f ((Get-Item -LiteralPath $env:DIST_APK).Length / 1MB)"
+certutil -hashfile "%DIST_APK%" SHA256
 if errorlevel 1 goto :fail
 echo.
 echo BUILD SUCCESS - signature and identity verified; runtime tests are separate.
