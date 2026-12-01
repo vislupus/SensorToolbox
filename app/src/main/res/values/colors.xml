@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Semantic colours, light theme. The dark counterparts live in values-night/colors.xml. -->
+<resources>
+    <color name="background">#F4F6F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#E4E8ED</color>
+    <color name="on_surface">#1B1F24</color>
+    <color name="on_surface_variant">#56606C</color>
+    <color name="outline">#C5CBD3</color>
+    <color name="ripple">#24000000</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="status_busy">#EF6C00</color>
+    <color name="level_ok">#2E8B57</color>
+    <color name="warn">#C62828</color>
+
+    <!-- Selectable accents (Settings > Accent colour). Keys match AppConfig.ACCENTS. -->
+    <color name="accent_teal">#00796B</color>
+    <color name="accent_blue">#1565C0</color>
+    <color name="accent_green">#2E7D32</color>
+    <color name="accent_orange">#B55400</color>
+    <color name="accent_red">#C62828</color>
+    <color name="accent_purple">#6A1B9A</color>
+
+    <!-- Satellite constellations; each is also marked with a letter, never by colour alone. -->
+    <color name="sat_gps">#1E88E5</color>
+    <color name="sat_glonass">#E53935</color>
+    <color name="sat_galileo">#43A047</color>
+    <color name="sat_beidou">#FB8C00</color>
+    <color name="sat_qzss">#8E24AA</color>
+    <color name="sat_other">#757575</color>
+
+    <!-- Unit converter: one colour per category (lightened automatically in the dark theme). -->
+    <color name="cat_length">#1E88E5</color>
+    <color name="cat_area">#43A047</color>
+    <color name="cat_volume">#0097A7</color>
+    <color name="cat_mass">#8E24AA</color>
+    <color name="cat_temperature">#E53935</color>
+    <color name="cat_speed">#EF6C00</color>
+    <color name="cat_pressure">#5E35B1</color>
+    <color name="cat_energy">#B8860B</color>
+    <color name="cat_power">#D81B60</color>
+    <color name="cat_time">#00897B</color>
+    <color name="cat_data">#3949AB</color>
+    <color name="cat_angle">#6D4C41</color>
+
+    <color name="launcher_background">#00796B</color>
+</resources>

@@ -1,3 +1,20 @@
+# ---- Android / Gradle project --------------------------------------------------------------
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+dist/
+*.iml
+.idea/
+# Secrets and machine-specific files - never commit
+signing/
+keystore.properties
+build-local.bat
+*.jks
+*.keystore
+
+# ---- General Java / Kotlin (GitHub template) -------------------------------------------------
 # Compiled class file
 *.class
 
@@ -25,3 +42,6 @@ replay_pid*
 
 # Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
 .kotlin/
+
+# The Gradle wrapper must be committed so that gradlew.bat works without a global Gradle.
+!gradle/wrapper/gradle-wrapper.jar

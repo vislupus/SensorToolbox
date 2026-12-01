@@ -1,0 +1,7 @@
+# Files that existed in earlier versions of this project and were removed since.
+# The scripts delete them (see tools\env.bat) so that unpacking a new version over an old
+# folder always builds. One path per line, relative to the project folder.
+app\src\main\java\com\vislupus\toolbox\tools\SatellitesScreen.kt
+app\src\main\res\drawable\ic_satellites.xml
+setup-signing.bat
+keystore.properties.example

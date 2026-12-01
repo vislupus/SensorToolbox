@@ -1,0 +1,11 @@
+# Line endings: Windows scripts must keep CRLF, shell scripts LF, on every platform.
+* text=auto
+*.bat text eol=crlf
+gradlew text eol=lf
+*.sh text eol=lf
+
+# Binary files
+*.jar binary
+*.apk binary
+*.png binary
+*.jpg binary

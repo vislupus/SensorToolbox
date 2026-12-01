@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Инструменти</string>
+
+    <!-- Common -->
+    <string name="back">Назад</string>
+    <string name="settings">Настройки</string>
+    <string name="reset">Нулиране</string>
+    <string name="start">Старт</string>
+    <string name="stop">Стоп</string>
+    <string name="copy">Копирай</string>
+    <string name="share">Сподели</string>
+    <string name="copied">Копирано</string>
+    <string name="increase">Увеличи</string>
+    <string name="decrease">Намали</string>
+    <string name="calibration_factor">Калибриране</string>
+    <string name="stat_min">Мин</string>
+    <string name="stat_avg">Средно</string>
+    <string name="stat_max">Макс</string>
+    <string name="stat_leq">Leq</string>
+    <string name="sensor_missing">Телефонът няма сензора, нужен за този инструмент.</string>
+    <string name="no_app_found">Няма приложение, което да отвори това.</string>
+    <string name="permission_grant">Разреши</string>
+    <string name="permission_open_settings">Настройки на приложението</string>
+
+    <!-- Tools -->
+    <string name="tool_level">Нивелир</string>
+    <string name="tool_compass">Компас</string>
+    <string name="tool_ruler">Линийка</string>
+    <string name="tool_protractor">Ъгломер</string>
+    <string name="tool_sound">Шумомер</string>
+    <string name="tool_lux">Луксметър</string>
+    <string name="tool_vibration">Вибрации</string>
+    <string name="tool_metal">Металотърсач</string>
+    <string name="tool_gps">GPS</string>
+    <string name="tool_speed">Скоростомер</string>
+    <string name="tool_cell">Мобилен сигнал</string>
+    <string name="tool_wifi">Wi-Fi сигнал</string>
+    <string name="tool_morse">Морзов фенер</string>
+    <string name="tool_net">Интернет тест</string>
+    <string name="tool_sensors">Сензори</string>
+    <string name="tool_battery">Батерия</string>
+    <string name="tool_spectrum">Спектър на звука</string>
+    <string name="tool_bluetooth">Bluetooth радар</string>
+    <string name="tool_nfc">NFC четец</string>
+    <string name="tool_pedometer">Крачкомер</string>
+    <string name="tool_units">Конвертор</string>
+
+    <!-- Settings -->
+    <string name="setting_theme">Тема</string>
+    <string name="theme_system">Според системата</string>
+    <string name="theme_light">Светла</string>
+    <string name="theme_dark">Тъмна</string>
+    <string name="setting_language">Език</string>
+    <string name="language_system">Според системата</string>
+    <string name="setting_accent">Акцентен цвят</string>
+    <string name="setting_text_size">Размер на текста</string>
+    <string name="setting_speed_unit">Единица за скорост</string>
+    <string name="setting_keep_screen_on">Екранът остава включен, докато е отворен инструмент</string>
+    <string name="setting_reset">Връщане на настройките</string>
+    <string name="setting_reset_message">Всички настройки и калибрирания се връщат към първоначалните стойности.</string>
+    <string name="setting_reset_confirm">Върни</string>
+    <string name="about">%1$s %2$s\nИкони: Lucide (лиценз ISC)</string>
+    <string-array name="accent_names">
+        <item>Тюркоаз</item>
+        <item>Синьо</item>
+        <item>Зелено</item>
+        <item>Оранжево</item>
+        <item>Червено</item>
+        <item>Лилаво</item>
+    </string-array>
+    <string-array name="text_scale_names">
+        <item>Малък</item>
+        <item>Нормален</item>
+        <item>Голям</item>
+        <item>Много голям</item>
+    </string-array>
+    <string-array name="wind_names">
+        <item>С</item>
+        <item>СИ</item>
+        <item>И</item>
+        <item>ЮИ</item>
+        <item>Ю</item>
+        <item>ЮЗ</item>
+        <item>З</item>
+        <item>СЗ</item>
+    </string-array>
+
+    <!-- Level -->
+    <string name="level_set_zero">Задай нула</string>
+    <string name="level_clear_zero">Изчисти нулата</string>
+    <string name="level_zero_too_tilted">Наклонът е твърде голям за нула. Поставете телефона върху почти равна повърхност.</string>
+    <string name="level_mode_flat">Повърхност · телефонът лежи</string>
+    <string name="level_mode_edge">Ръб · телефонът е изправен на страна</string>
+    <string name="level_flat_value">X %1$s° Y %2$s°</string>
+    <string name="level_edge_value">%1$s° (%2$s %%)</string>
+
+    <!-- Compass -->
+    <string name="compass_value">%1$s° %2$s</string>
+    <string name="compass_true_north">Географски север</string>
+    <string name="compass_magnetic">Магнитен север</string>
+    <string name="compass_true">Географски север (деклинация %1$s°)</string>
+    <string name="compass_no_location">Магнитен север · още няма известна позиция, отворете веднъж инструмента GPS</string>
+    <string name="compass_field">Магнитно поле %1$s µT</string>
+    <string name="compass_calibrate">Ниска точност: движете телефона във формата на осмица, далеч от метал.</string>
+
+    <!-- Ruler -->
+    <string name="ruler_value">%1$s mm · %2$s in</string>
+    <string name="ruler_hint">Плъзнете линията, за да измерите. Сверете скалата с банкова карта (85,6 mm) и при нужда коригирайте калибрирането.</string>
+
+    <!-- Protractor -->
+    <string name="protractor_touch">Докосване</string>
+    <string name="protractor_plumb">Отвес</string>
+    <string name="protractor_touch_value">%1$s° / %2$s°</string>
+    <string name="protractor_touch_hint">Опрете предмета на долната линия и плъзнете рамото по ръба му.</string>
+    <string name="protractor_plumb_hint">Дръжте телефона изправен до повърхността; ъгълът е отклонението от вертикала или хоризонтала.</string>
+    <string name="protractor_hold_upright">Дръжте телефона изправен.</string>
+
+    <!-- Sound meter -->
+    <string name="sound_permission_reason">Шумомерът използва микрофона, за да измери силата на звука. Звукът се анализира само в телефона; нищо не се записва и не се изпраща.</string>
+    <string name="sound_note">Измерване…</string>
+    <string name="sound_calibration">Корекция</string>
+    <string name="sound_disclaimer">Стойностите са приблизителни: микрофоните на телефоните не са калибрирани и се насищат при силен звук. Нагласете корекцията по истински шумомер.</string>
+    <string name="sound_unavailable">Микрофонът не е достъпен в момента.</string>
+    <string name="sound_very_quiet">Много тихо</string>
+    <string name="sound_quiet">Тихо · библиотека, спокойна стая</string>
+    <string name="sound_moderate">Умерено · разговор</string>
+    <string name="sound_loud">Шумно · оживена улица</string>
+    <string name="sound_very_loud">Много шумно · пазете слуха си</string>
+
+    <!-- Light meter -->
+    <string name="lux_note">Насочете горната част на екрана към източника на светлина.</string>
+    <string name="lux_dark">Тъмно</string>
+    <string name="lux_dim">Полумрак · стая вечер</string>
+    <string name="lux_indoor">Вътрешно осветление</string>
+    <string name="lux_bright">Светло · облачен ден</string>
+    <string name="lux_daylight">Пряка дневна светлина</string>
+
+    <!-- Vibration -->
+    <string name="vibration_note">Поставете телефона върху повърхността, която измервате.</string>
+    <string name="vibration_intensity">Интензивност ≈ %1$s (скала на Меркали)</string>
+    <string name="vibration_disclaimer">Голямото число е скорошният връх. Степента е ориентировъчна: телефонът не е сеизмометър.</string>
+
+    <!-- Metal detector -->
+    <string name="metal_note">Земното поле е около 25–65 µT. По-високи стойности означават желязо, стомана или магнит наблизо.</string>
+    <string name="metal_threshold">Сигнал над (µT)</string>
+    <string name="metal_sound">Звуков сигнал над прага</string>
+
+    <!-- Location tools -->
+    <string name="location_permission_reason">Инструментът се нуждае от точно местоположение, за да чете GPS приемника. Позицията остава в телефона, освен ако сами не я споделите.</string>
+    <string name="location_off">Местоположението е изключено.</string>
+    <string name="location_open_settings">Настройки за местоположение</string>
+    <string name="location_no_gps">Телефонът няма GPS приемник.</string>
+    <string name="gps_waiting">Изчакване на GPS сигнал… излезте на открито с ясна видимост към небето.</string>
+    <string name="gps_fixed">Позицията е определена</string>
+    <string name="gps_dd">Десетични</string>
+    <string name="gps_dmm">Град. минути</string>
+    <string name="gps_dms">Град. мин. сек.</string>
+    <string name="gps_utm">UTM</string>
+    <string name="gps_altitude">Височина</string>
+    <string name="gps_accuracy">Точност</string>
+    <string name="gps_accuracy_value">± %1$s m</string>
+    <string name="gps_speed">Скорост</string>
+    <string name="gps_bearing">Курс</string>
+    <string name="gps_map">Карта</string>
+
+    <!-- Speedometer -->
+    <string name="speed_distance">Разстояние</string>
+    <string name="speed_timer_title">Скорост по разстояние и време</string>
+    <string name="speed_timer_hint">Въведете разстоянието между две точки, натиснете „Старт“, когато обектът мине първата, и „Стоп“ при втората.</string>
+    <string name="speed_timer_distance">Разстояние, m</string>
+    <string name="speed_timer_need_distance">Въведете разстояние, по-голямо от нула.</string>
+    <string name="speed_timer_running">Засичане…</string>
+    <string name="speed_timer_value">%1$s s → %2$s %3$s</string>
+
+    <!-- Satellites -->
+    <string name="sat_total">Общо</string>
+    <string name="sat_other">Други</string>
+    <string name="sat_sky">Изглед на небето със сателитите, север нагоре</string>
+    <string name="sat_signal">Сила на сигнала по сателити</string>
+    <string name="sat_legend">Запълнен = използван за позицията · G GPS · R GLONASS · E Galileo · C BeiDou · J QZSS</string>
+
+    <!-- Light meter: other units -->
+    <string name="lux_fc">Фут-кандели</string>
+    <string name="lux_ev">Експозиционно число (ISO 100)</string>
+    <string name="lux_irradiance">Облъченост (дневна светлина)</string>
+    <string name="lux_ppfd">PPFD за растения (дневна светлина)</string>
+    <string name="lux_units_note">Фут-канделите и EV са точни преобразувания. W/m² и PPFD са оценки, валидни само за дневна светлина: сензорът не вижда цвета на светлината, затова при лампи са неверни.</string>
+
+    <!-- Signal tools -->
+    <string-array name="signal_levels">
+        <item>Няма сигнал</item>
+        <item>Слаб</item>
+        <item>Среден</item>
+        <item>Добър</item>
+        <item>Отличен</item>
+    </string-array>
+    <string name="cell_no_radio">Устройството няма мобилна мрежа.</string>
+    <string name="cell_waiting">Изчакване на мобилната мрежа…</string>
+    <string name="cell_permission_reason">Android дава подробности за клетките (идентификатори, честотна лента, съседни клетки) само на приложения с разрешение за точно местоположение. Данните остават в телефона.</string>
+    <string name="cell_details_need_permission">Разрешете местоположението по-горе, за да видите свързаните клетки.</string>
+    <string name="cell_serving">Свързани клетки</string>
+    <string name="cell_neighbours">Съседни клетки</string>
+    <string name="cell_no_neighbours">Няма отчетени</string>
+    <string name="cell_no_info">Няма данни за клетките. Проверете дали местоположението е включено и има активна SIM карта.</string>
+    <string name="wifi_no_hardware">Устройството няма Wi-Fi.</string>
+    <string name="wifi_off">Wi-Fi е изключен.</string>
+    <string name="wifi_not_connected">Няма връзка с Wi-Fi мрежа.</string>
+    <string name="wifi_quality">%1$s · %2$d %%</string>
+    <string name="wifi_network">Мрежа</string>
+    <string name="wifi_bssid">Точка за достъп</string>
+    <string name="wifi_channel">Канал</string>
+    <string name="wifi_channel_short">кан. %1$d</string>
+    <string name="wifi_speed">Скорост на връзката</string>
+    <string name="wifi_standard">Стандарт</string>
+    <string name="wifi_ip">IP адрес</string>
+    <string name="wifi_nearby">Мрежи наблизо</string>
+    <string name="wifi_permission_reason">Android показва имената на мрежите и мрежите наблизо само на приложения с разрешение за точно местоположение. Данните остават в телефона.</string>
+    <string name="wifi_hidden">(скрита мрежа)</string>
+    <string name="wifi_name_needs_permission">Разрешете местоположението, за да видите името</string>
+    <string name="wifi_no_networks">Още няма намерени мрежи. Местоположението трябва да е включено.</string>
+
+    <!-- Morse light -->
+    <string name="morse_hint">Съобщение</string>
+    <string name="morse_empty">Напишете съобщение, за да видите морзовия му код.</string>
+    <string name="morse_duration">Продължителност %1$s s</string>
+    <string name="morse_skipped">Пропуснати (без морзов код): %1$s</string>
+    <string name="morse_send">Изпрати</string>
+    <string name="morse_light_on">Включи светлината</string>
+    <string name="morse_light_off">Изключи светлината</string>
+    <string name="morse_unit">Дължина на точката</string>
+    <string name="morse_repeat">Повтаряй до спиране</string>
+    <string name="morse_lamp">Сигнална лампа</string>
+    <string name="morse_no_flash">Телефонът няма светкавица. Вместо нея мига лампата на екрана.</string>
+    <string name="morse_flash_busy">Светкавицата не е достъпна в момента. Затворете камерата и опитайте отново.</string>
+
+    <!-- Signal: shared -->
+    <string name="dbm_hint">dBm е логаритмична скала за мощност и тук винаги е отрицателна: колкото по-близо до 0, толкова по-силен е сигналът.</string>
+    <string name="cell_radar_note">Радар на сигнала: колкото по-близо до центъра, толкова по-силна е клетката. Запълнена точка = свързана. Посоката към кулата не е известна.</string>
+    <string name="cell_distance">Около %1$s до кулата (по timing advance)</string>
+    <string name="cell_distance_unknown">Разстояние до кулата: мрежата не го съобщава в момента</string>
+    <string name="wifi_distance">Разстояние (оценка)</string>
+    <string name="wifi_radar_note">Радар на разстоянието: оценка по силата на сигнала, все едно няма стени, затова е само ориентир. Запълнена точка = свързана мрежа. Посоката не е известна.</string>
+
+    <!-- GPS: heading and tilt -->
+    <string name="gps_heading_magnetic">Посока по компас (магнитна)</string>
+    <string name="gps_heading_true">Посока по компас (географска)</string>
+    <string name="gps_tilt">Наклон: напред / встрани</string>
+
+    <!-- Internet test -->
+    <string name="net_idle">Натиснете „Старт“, за да измерите връзката.</string>
+    <string name="net_phase_latency">Измерване на времето за отговор…</string>
+    <string name="net_phase_download">Измерване на изтеглянето…</string>
+    <string name="net_phase_upload">Измерване на качването…</string>
+    <string name="net_done">Готово · циферблатът показва скоростта на изтегляне</string>
+    <string name="net_stopped">Спряно</string>
+    <string name="net_failed">Тестът не успя: %1$s</string>
+    <string name="net_download">Изтегляне</string>
+    <string name="net_upload">Качване</string>
+    <string name="net_ping">Пинг, ms</string>
+    <string name="net_jitter">Джитър</string>
+    <string name="net_connection">Връзка</string>
+    <string name="net_estimate">Оценка на Android ↓ / ↑</string>
+    <string name="net_estimate_value">%1$s / %2$s Mbit/s</string>
+    <string name="net_server">Тестов сървър</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="net_mobile">Мобилни данни</string>
+    <string name="net_ethernet">Ethernet</string>
+    <string name="net_other">Друга мрежа</string>
+    <string name="net_none">Няма връзка</string>
+    <string name="net_no_internet">без достъп до интернет</string>
+    <string name="net_metered">с лимит на данните</string>
+    <string name="net_usage">Един тест прехвърля до около %1$d MB данни по тази връзка.</string>
+
+    <!-- Sensors -->
+    <string name="sensors_summary">Показани са %1$d вида сензори · телефонът съобщава за %2$d сензора</string>
+    <string name="sensors_note">Сурови показания направо от хардуера. Тире означава, че сензорът още не е дал стойност или изисква разрешение, което приложението не иска (например броячът на крачки).</string>
+
+    <!-- Battery -->
+    <string name="battery_temperature">Температура</string>
+    <string name="battery_current">Ток</string>
+    <string name="battery_voltage">Напрежение</string>
+    <string name="battery_status">Състояние</string>
+    <string name="battery_source">Захранване</string>
+    <string name="battery_power">Мощност</string>
+    <string name="battery_time_to_full">До пълно зареждане</string>
+    <string name="battery_time_value">%1$d ч %2$d мин</string>
+    <string name="battery_estimating">измерва се…</string>
+    <string name="battery_charge">Оставащ заряд</string>
+    <string name="battery_health">Здраве</string>
+    <string name="battery_technology">Технология</string>
+    <string name="battery_charging">Зарежда се</string>
+    <string name="battery_discharging">Разрежда се</string>
+    <string name="battery_full">Пълна</string>
+    <string name="battery_not_charging">Не се зарежда</string>
+    <string name="battery_source_ac">Зарядно</string>
+    <string name="battery_source_usb">USB</string>
+    <string name="battery_source_wireless">Безжично</string>
+    <string name="battery_source_battery">Батерия</string>
+    <string name="battery_source_other">Друго</string>
+    <string name="battery_health_good">Добро</string>
+    <string name="battery_health_overheat">Прегряване</string>
+    <string name="battery_health_cold">Твърде студена</string>
+    <string name="battery_health_dead">Изтощена</string>
+    <string name="battery_health_over_voltage">Пренапрежение</string>
+    <string name="battery_health_failure">Повреда</string>
+    <string name="battery_note">Графиката показва тока на батерията. Знакът и точността зависят от телефона: при повечето положителна стойност означава зареждане. Време до пълно зареждане със знак ≈ е собствена оценка на приложението по тока на зареждане; краят на зареждането е по-бавен, затова предвидете малко повече.</string>
+
+    <!-- GPS: searching -->
+    <string name="gps_search_title">Търсене на сателити</string>
+    <string name="gps_search_detail">Използваем сигнал от %1$d от %2$d сателита, нужни за позиция.</string>
+    <string name="gps_fix_title">Позицията е определена</string>
+    <string name="gps_fix_detail">Първото определяне отне %1$s s · използват се %2$d сателита</string>
+    <string name="gps_fix_detail_short">Използват се %1$d сателита</string>
+    <string name="gps_last_known">Засега по-долу е последната известна позиция, от %1$s.</string>
+    <string name="gps_progress">Напредък на търсенето на сателити</string>
+
+    <!-- Bluetooth radar -->
+    <string name="bluetooth_missing">Телефонът няма Bluetooth Low Energy.</string>
+    <string name="bluetooth_off">Bluetooth е изключен.</string>
+    <string name="bluetooth_open_settings">Настройки за Bluetooth</string>
+    <string name="bluetooth_permission_reason">За да открива Bluetooth устройства наблизо, Android иска разрешението „Устройства в близост“ (при Android 11 и по-стари: разрешение за местоположение, с включено местоположение). Приложението само слуша какво излъчват устройствата и никога не се свързва с тях.</string>
+    <string name="bluetooth_need_permission">Нужно е разрешение, за да се търсят устройства.</string>
+    <string name="bluetooth_searching">Слушане за устройства…</string>
+    <string name="bluetooth_found">Устройства наблизо: %1$d</string>
+    <string name="bluetooth_failed">Търсенето не можа да започне. Изключете и включете Bluetooth и отворете инструмента отново.</string>
+    <string name="bluetooth_radar_note">Разстоянието е груба оценка по силата на сигнала; посоката не е известна. Запълнена точка = устройството излъчва име.</string>
+    <string name="bluetooth_devices">Устройства, най-силните първи</string>
+    <string name="bluetooth_unnamed">(без име)</string>
+
+    <!-- NFC reader -->
+    <string name="nfc_missing">Телефонът няма NFC.</string>
+    <string name="nfc_off">NFC е изключен.</string>
+    <string name="nfc_open_settings">Настройки за NFC</string>
+    <string name="nfc_ready">Допрете етикет или карта до гърба на телефона.</string>
+    <string name="nfc_read">Прочетени етикети: %1$d · допрете друг, за да го прочетете</string>
+    <string name="nfc_id">Идентификатор</string>
+    <string name="nfc_technologies">Технологии</string>
+    <string name="nfc_type">Тип</string>
+    <string name="nfc_memory">NDEF памет</string>
+    <string name="nfc_memory_value">%1$d байта · %2$s</string>
+    <string name="nfc_writable">може да се записва</string>
+    <string name="nfc_read_only">само за четене</string>
+    <string name="nfc_sectors">сектора</string>
+    <string name="nfc_content">Съдържание (NDEF записи)</string>
+    <string name="nfc_no_ndef">На този етикет няма NDEF съдържание.</string>
+    <string name="nfc_link">Връзка</string>
+    <string name="nfc_text">Текст</string>
+    <string name="nfc_record">Запис</string>
+    <string name="nfc_note">Само четене: върху етикета не се записва нищо, връзките се показват, но не се отварят, а платежните карти показват само технологията си, не и данните.</string>
+
+    <!-- Sound spectrum -->
+    <string name="spectrum_listening">Слушане…</string>
+    <string name="spectrum_note_value">Най-близка нота %1$s · %2$s цента</string>
+    <string name="spectrum_note">Ленти от ниските честоти вляво до високите вдясно (40 Hz до 16 kHz). Числото е най-силната честота в момента.</string>
+
+    <!-- Pedometer -->
+    <string name="pedometer_missing">Телефонът няма нито брояч на крачки, нито сензор за движение.</string>
+    <string name="pedometer_steps">крачки</string>
+    <string name="pedometer_source_hardware">От брояча на крачки в телефона · от последното нулиране</string>
+    <string name="pedometer_source_motion_waiting">От сензора за движение, докато този екран е отворен. Броячът на телефона още не се е обадил; често му трябват десетина крачки.</string>
+    <string name="pedometer_source_motion_only">От сензора за движение, докато този екран е отворен. Телефонът няма чип за броене на крачки.</string>
+    <string name="pedometer_source_motion_no_permission">От сензора за движение, докато този екран е отворен. Разрешете „Физическа активност“, за да се брои и при изключен екран.</string>
+    <string name="pedometer_distance">Разстояние</string>
+    <string name="pedometer_pace">Крачки / мин</string>
+    <string name="pedometer_goal">Дневна цел</string>
+    <string name="pedometer_stride">Дължина на крачката</string>
+    <string name="pedometer_reset">Нулирай крачките</string>
+    <string name="pedometer_permission_reason">За броенето на крачки е нужно разрешението „Физическа активност“. Крачките идват от сензора на телефона и остават в него.</string>
+    <string name="pedometer_note">Два източника: броячът на телефона продължава да брои и при затворено приложение (рестарт на телефона го започва отначало); докато той се обади, крачките се броят от сензора за движение, докато този екран е отворен. Разстояние = крачки × дължина на крачката.</string>
+
+    <!-- Unit converter -->
+    <string name="units_category">Категория</string>
+    <string name="units_value">Стойност</string>
+    <string name="units_from">От единица</string>
+    <string name="units_hint">Докоснете резултат, за да го копирате.</string>
+    <string name="cat_length">Дължина</string>
+    <string name="cat_area">Площ</string>
+    <string name="cat_volume">Обем</string>
+    <string name="cat_mass">Маса</string>
+    <string name="cat_temperature">Температура</string>
+    <string name="cat_speed">Скорост</string>
+    <string name="cat_pressure">Налягане</string>
+    <string name="cat_energy">Енергия</string>
+    <string name="cat_power">Мощност</string>
+    <string name="cat_time">Време</string>
+    <string name="cat_data">Данни</string>
+    <string name="cat_angle">Ъгъл</string>
+</resources>

@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Toolbox</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="settings">Settings</string>
+    <string name="reset">Reset</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="copied">Copied</string>
+    <string name="increase">Increase</string>
+    <string name="decrease">Decrease</string>
+    <string name="calibration_factor">Calibration</string>
+    <string name="stat_min">Min</string>
+    <string name="stat_avg">Avg</string>
+    <string name="stat_max">Max</string>
+    <string name="stat_leq">Leq</string>
+    <string name="sensor_missing">This phone does not have the sensor this tool needs.</string>
+    <string name="no_app_found">No app can open this.</string>
+    <string name="permission_grant">Allow</string>
+    <string name="permission_open_settings">Open app settings</string>
+
+    <!-- Tools -->
+    <string name="tool_level">Level</string>
+    <string name="tool_compass">Compass</string>
+    <string name="tool_ruler">Ruler</string>
+    <string name="tool_protractor">Protractor</string>
+    <string name="tool_sound">Sound meter</string>
+    <string name="tool_lux">Light meter</string>
+    <string name="tool_vibration">Vibration</string>
+    <string name="tool_metal">Metal detector</string>
+    <string name="tool_gps">GPS</string>
+    <string name="tool_speed">Speedometer</string>
+    <string name="tool_cell">Mobile signal</string>
+    <string name="tool_wifi">Wi-Fi signal</string>
+    <string name="tool_morse">Morse light</string>
+    <string name="tool_net">Internet test</string>
+    <string name="tool_sensors">Sensors</string>
+    <string name="tool_battery">Battery</string>
+    <string name="tool_spectrum">Sound spectrum</string>
+    <string name="tool_bluetooth">Bluetooth radar</string>
+    <string name="tool_nfc">NFC reader</string>
+    <string name="tool_pedometer">Pedometer</string>
+    <string name="tool_units">Unit converter</string>
+
+    <!-- Settings -->
+    <string name="setting_theme">Theme</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_language">Language</string>
+    <string name="language_system">Follow system</string>
+    <string name="setting_accent">Accent colour</string>
+    <string name="setting_text_size">Text size</string>
+    <string name="setting_speed_unit">Speed unit</string>
+    <string name="setting_keep_screen_on">Keep the screen on while a tool is open</string>
+    <string name="setting_reset">Reset to defaults</string>
+    <string name="setting_reset_message">All settings and calibrations return to their original values.</string>
+    <string name="setting_reset_confirm">Reset</string>
+    <string name="about">%1$s %2$s\nIcons: Lucide (ISC License)</string>
+    <string-array name="accent_names">
+        <item>Teal</item>
+        <item>Blue</item>
+        <item>Green</item>
+        <item>Orange</item>
+        <item>Red</item>
+        <item>Purple</item>
+    </string-array>
+    <string-array name="text_scale_names">
+        <item>Small</item>
+        <item>Normal</item>
+        <item>Large</item>
+        <item>Extra large</item>
+    </string-array>
+    <!-- Eight compass points clockwise from north. -->
+    <string-array name="wind_names">
+        <item>N</item>
+        <item>NE</item>
+        <item>E</item>
+        <item>SE</item>
+        <item>S</item>
+        <item>SW</item>
+        <item>W</item>
+        <item>NW</item>
+    </string-array>
+
+    <!-- Level -->
+    <string name="level_set_zero">Set zero</string>
+    <string name="level_clear_zero">Clear zero</string>
+    <string name="level_zero_too_tilted">Too tilted to use as zero. Put the phone on a nearly level surface.</string>
+    <string name="level_mode_flat">Surface level · phone lying flat</string>
+    <string name="level_mode_edge">Edge level · phone standing on its side</string>
+    <string name="level_flat_value">X %1$s° Y %2$s°</string>
+    <string name="level_edge_value">%1$s° (%2$s %%)</string>
+
+    <!-- Compass -->
+    <string name="compass_value">%1$s° %2$s</string>
+    <string name="compass_true_north">True north</string>
+    <string name="compass_magnetic">Magnetic north</string>
+    <string name="compass_true">True north (declination %1$s°)</string>
+    <string name="compass_no_location">Magnetic north · no known position yet, open the GPS tool once</string>
+    <string name="compass_field">Magnetic field %1$s µT</string>
+    <string name="compass_calibrate">Low accuracy: move the phone in a figure of eight, away from metal.</string>
+
+    <!-- Ruler -->
+    <string name="ruler_value">%1$s mm · %2$s in</string>
+    <string name="ruler_hint">Drag the line to measure. Check the scale against a bank card (85.6 mm) and adjust the calibration if needed.</string>
+
+    <!-- Protractor -->
+    <string name="protractor_touch">Touch</string>
+    <string name="protractor_plumb">Plumb line</string>
+    <string name="protractor_touch_value">%1$s° / %2$s°</string>
+    <string name="protractor_touch_hint">Rest the object on the bottom line and drag the arm along its edge.</string>
+    <string name="protractor_plumb_hint">Hold the phone upright against the surface; the angle is the lean from vertical or horizontal.</string>
+    <string name="protractor_hold_upright">Hold the phone upright.</string>
+
+    <!-- Sound meter -->
+    <string name="sound_permission_reason">The sound meter needs the microphone to measure loudness. Audio is only analysed on the phone; nothing is recorded or sent.</string>
+    <string name="sound_note">Measuring…</string>
+    <string name="sound_calibration">Calibration offset</string>
+    <string name="sound_disclaimer">Approximate values: phone microphones are not calibrated and clip at loud levels. Adjust the offset against a real sound level meter.</string>
+    <string name="sound_unavailable">The microphone is not available right now.</string>
+    <string name="sound_very_quiet">Very quiet</string>
+    <string name="sound_quiet">Quiet · library, quiet room</string>
+    <string name="sound_moderate">Moderate · conversation</string>
+    <string name="sound_loud">Loud · busy street</string>
+    <string name="sound_very_loud">Very loud · protect your hearing</string>
+
+    <!-- Light meter -->
+    <string name="lux_note">Point the top of the screen at the light source.</string>
+    <string name="lux_dark">Dark</string>
+    <string name="lux_dim">Dim · evening room</string>
+    <string name="lux_indoor">Indoor lighting</string>
+    <string name="lux_bright">Bright · overcast daylight</string>
+    <string name="lux_daylight">Direct daylight</string>
+
+    <!-- Vibration -->
+    <string name="vibration_note">Put the phone on the surface to measure.</string>
+    <string name="vibration_intensity">Intensity ≈ %1$s (Mercalli scale)</string>
+    <string name="vibration_disclaimer">The large number is the recent peak. The intensity class is a rough guide: a phone is not a seismometer.</string>
+
+    <!-- Metal detector -->
+    <string name="metal_note">The Earth\'s field is about 25–65 µT. Higher readings mean iron, steel or a magnet nearby.</string>
+    <string name="metal_threshold">Alert above (µT)</string>
+    <string name="metal_sound">Beep above the alert level</string>
+
+    <!-- Location tools -->
+    <string name="location_permission_reason">This tool needs precise location to read the GPS receiver. The position stays on the phone unless you share it yourself.</string>
+    <string name="location_off">Location is switched off.</string>
+    <string name="location_open_settings">Open location settings</string>
+    <string name="location_no_gps">This phone has no GPS receiver.</string>
+    <string name="gps_waiting">Waiting for a GPS fix… go outdoors for a clear view of the sky.</string>
+    <string name="gps_fixed">Position fixed</string>
+    <string name="gps_dd">Decimal</string>
+    <string name="gps_dmm">Deg. minutes</string>
+    <string name="gps_dms">Deg. min. sec.</string>
+    <string name="gps_utm">UTM</string>
+    <string name="gps_altitude">Altitude</string>
+    <string name="gps_accuracy">Accuracy</string>
+    <string name="gps_accuracy_value">± %1$s m</string>
+    <string name="gps_speed">Speed</string>
+    <string name="gps_bearing">Course</string>
+    <string name="gps_map">Map</string>
+
+    <!-- Speedometer -->
+    <string name="speed_distance">Distance</string>
+    <string name="speed_timer_title">Speed from distance and time</string>
+    <string name="speed_timer_hint">Enter the distance between two points, press Start when the object passes the first and Stop at the second.</string>
+    <string name="speed_timer_distance">Distance, m</string>
+    <string name="speed_timer_need_distance">Enter a distance greater than zero.</string>
+    <string name="speed_timer_running">Timing…</string>
+    <string name="speed_timer_value">%1$s s → %2$s %3$s</string>
+
+    <!-- Satellites -->
+    <string name="sat_total">All</string>
+    <string name="sat_other">Other</string>
+    <string name="sat_sky">Sky view of satellites, north up</string>
+    <string name="sat_signal">Signal strength per satellite</string>
+    <string name="sat_legend">Filled = used for the position · G GPS · R GLONASS · E Galileo · C BeiDou · J QZSS</string>
+
+    <!-- Light meter: other units -->
+    <string name="lux_fc">Foot-candles</string>
+    <string name="lux_ev">Exposure value (ISO 100)</string>
+    <string name="lux_irradiance">Irradiance (daylight)</string>
+    <string name="lux_ppfd">PPFD for plants (daylight)</string>
+    <string name="lux_units_note">Foot-candles and EV are exact conversions. W/m² and PPFD are estimates that hold for daylight only: the sensor cannot see the colour of the light, so they are wrong under lamps.</string>
+
+    <!-- Signal tools -->
+    <string-array name="signal_levels">
+        <item>No signal</item>
+        <item>Weak</item>
+        <item>Fair</item>
+        <item>Good</item>
+        <item>Excellent</item>
+    </string-array>
+    <string name="cell_no_radio">This device has no mobile network radio.</string>
+    <string name="cell_waiting">Waiting for the mobile network…</string>
+    <string name="cell_permission_reason">Android gives cell details (cell IDs, band, neighbouring cells) only to apps with precise location permission. The data stays on the phone.</string>
+    <string name="cell_details_need_permission">Allow location above to see the connected cells.</string>
+    <string name="cell_serving">Connected cells</string>
+    <string name="cell_neighbours">Neighbouring cells</string>
+    <string name="cell_no_neighbours">None reported</string>
+    <string name="cell_no_info">No cell information. Check that location is switched on and a SIM is active.</string>
+    <string name="wifi_no_hardware">This device has no Wi-Fi.</string>
+    <string name="wifi_off">Wi-Fi is switched off.</string>
+    <string name="wifi_not_connected">Not connected to a Wi-Fi network.</string>
+    <string name="wifi_quality">%1$s · %2$d %%</string>
+    <string name="wifi_network">Network</string>
+    <string name="wifi_bssid">Access point</string>
+    <string name="wifi_channel">Channel</string>
+    <string name="wifi_channel_short">ch %1$d</string>
+    <string name="wifi_speed">Link speed</string>
+    <string name="wifi_standard">Standard</string>
+    <string name="wifi_ip">IP address</string>
+    <string name="wifi_nearby">Nearby networks</string>
+    <string name="wifi_permission_reason">Android shows network names and nearby networks only to apps with precise location permission. The data stays on the phone.</string>
+    <string name="wifi_hidden">(hidden network)</string>
+    <string name="wifi_name_needs_permission">Allow location to see the name</string>
+    <string name="wifi_no_networks">No networks listed yet. Location must be switched on.</string>
+
+    <!-- Morse light -->
+    <string name="morse_hint">Message</string>
+    <string name="morse_empty">Type a message to see its Morse code.</string>
+    <string name="morse_duration">Duration %1$s s</string>
+    <string name="morse_skipped">Left out (no Morse code): %1$s</string>
+    <string name="morse_send">Send</string>
+    <string name="morse_light_on">Light on</string>
+    <string name="morse_light_off">Light off</string>
+    <string name="morse_unit">Dot length</string>
+    <string name="morse_repeat">Repeat until stopped</string>
+    <string name="morse_lamp">Signal lamp</string>
+    <string name="morse_no_flash">This phone has no flash. The lamp on the screen blinks instead.</string>
+    <string name="morse_flash_busy">The flash is not available right now. Close the camera and try again.</string>
+
+    <!-- Signal: shared -->
+    <string name="dbm_hint">dBm is a logarithmic power scale and is always negative here: the closer to 0, the stronger the signal.</string>
+    <string name="cell_radar_note">Signal radar: the closer to the centre, the stronger the cell. Filled = connected. The direction of a tower is not known.</string>
+    <string name="cell_distance">About %1$s to the tower (from timing advance)</string>
+    <string name="cell_distance_unknown">Distance to the tower: not reported by the network right now</string>
+    <string name="wifi_distance">Distance (estimate)</string>
+    <string name="wifi_radar_note">Distance radar: estimated from signal strength as if there were no walls, so treat it as a rough guide. Filled = connected. Direction is not known.</string>
+
+    <!-- GPS: heading and tilt -->
+    <string name="gps_heading_magnetic">Compass heading (magnetic)</string>
+    <string name="gps_heading_true">Compass heading (true north)</string>
+    <string name="gps_tilt">Tilt: forward / sideways</string>
+
+    <!-- Internet test -->
+    <string name="net_idle">Press Start to measure this connection.</string>
+    <string name="net_phase_latency">Measuring response time…</string>
+    <string name="net_phase_download">Measuring download…</string>
+    <string name="net_phase_upload">Measuring upload…</string>
+    <string name="net_done">Finished · the gauge shows the download speed</string>
+    <string name="net_stopped">Stopped</string>
+    <string name="net_failed">The test failed: %1$s</string>
+    <string name="net_download">Download</string>
+    <string name="net_upload">Upload</string>
+    <string name="net_ping">Ping, ms</string>
+    <string name="net_jitter">Jitter</string>
+    <string name="net_connection">Connection</string>
+    <string name="net_estimate">Android estimate ↓ / ↑</string>
+    <string name="net_estimate_value">%1$s / %2$s Mbit/s</string>
+    <string name="net_server">Test server</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="net_mobile">Mobile data</string>
+    <string name="net_ethernet">Ethernet</string>
+    <string name="net_other">Other network</string>
+    <string name="net_none">No connection</string>
+    <string name="net_no_internet">no internet access</string>
+    <string name="net_metered">metered</string>
+    <string name="net_usage">One test transfers up to about %1$d MB of data on this connection.</string>
+
+    <!-- Sensors -->
+    <string name="sensors_summary">%1$d sensor types shown · %2$d sensors reported by the phone</string>
+    <string name="sensors_note">Raw readings straight from the hardware. A dash means the sensor has not reported yet or needs a permission this app does not ask for (for example the step counter).</string>
+
+    <!-- Battery -->
+    <string name="battery_temperature">Temperature</string>
+    <string name="battery_current">Current</string>
+    <string name="battery_voltage">Voltage</string>
+    <string name="battery_status">Status</string>
+    <string name="battery_source">Power source</string>
+    <string name="battery_power">Power</string>
+    <string name="battery_time_to_full">Time to full</string>
+    <string name="battery_time_value">%1$d h %2$d min</string>
+    <string name="battery_estimating">measuring…</string>
+    <string name="battery_charge">Remaining charge</string>
+    <string name="battery_health">Health</string>
+    <string name="battery_technology">Technology</string>
+    <string name="battery_charging">Charging</string>
+    <string name="battery_discharging">Discharging</string>
+    <string name="battery_full">Full</string>
+    <string name="battery_not_charging">Not charging</string>
+    <string name="battery_source_ac">Charger</string>
+    <string name="battery_source_usb">USB</string>
+    <string name="battery_source_wireless">Wireless</string>
+    <string name="battery_source_battery">Battery</string>
+    <string name="battery_source_other">Other</string>
+    <string name="battery_health_good">Good</string>
+    <string name="battery_health_overheat">Overheated</string>
+    <string name="battery_health_cold">Too cold</string>
+    <string name="battery_health_dead">Worn out</string>
+    <string name="battery_health_over_voltage">Over-voltage</string>
+    <string name="battery_health_failure">Failure</string>
+    <string name="battery_note">The graph shows the battery current. Its sign and precision depend on the phone: on most phones positive means charging. A time to full marked with ≈ is this app’s own estimate from the charging current; the last part of a charge is slower, so allow some extra.</string>
+
+    <!-- GPS: searching -->
+    <string name="gps_search_title">Searching for satellites</string>
+    <string name="gps_search_detail">Usable signal from %1$d of the %2$d satellites a position needs.</string>
+    <string name="gps_fix_title">Position fixed</string>
+    <string name="gps_fix_detail">First fix took %1$s s · %2$d satellites in use</string>
+    <string name="gps_fix_detail_short">%1$d satellites in use</string>
+    <string name="gps_last_known">Shown below for now: the last known position, from %1$s.</string>
+    <string name="gps_progress">Progress of the satellite search</string>
+
+    <!-- Bluetooth radar -->
+    <string name="bluetooth_missing">This phone has no Bluetooth Low Energy.</string>
+    <string name="bluetooth_off">Bluetooth is switched off.</string>
+    <string name="bluetooth_open_settings">Open Bluetooth settings</string>
+    <string name="bluetooth_permission_reason">To find Bluetooth devices nearby, Android asks for the “Nearby devices” permission (on Android 11 and older: the location permission, with location switched on). The app only listens to what devices broadcast and never connects to them.</string>
+    <string name="bluetooth_need_permission">Permission is needed to look for devices.</string>
+    <string name="bluetooth_searching">Listening for devices…</string>
+    <string name="bluetooth_found">Devices nearby: %1$d</string>
+    <string name="bluetooth_failed">The search could not start. Switch Bluetooth off and on, then open this tool again.</string>
+    <string name="bluetooth_radar_note">Distance is a rough estimate from signal strength; direction is not known. Filled = the device broadcasts a name.</string>
+    <string name="bluetooth_devices">Devices, strongest first</string>
+    <string name="bluetooth_unnamed">(no name)</string>
+
+    <!-- NFC reader -->
+    <string name="nfc_missing">This phone has no NFC.</string>
+    <string name="nfc_off">NFC is switched off.</string>
+    <string name="nfc_open_settings">Open NFC settings</string>
+    <string name="nfc_ready">Hold a tag or card against the back of the phone.</string>
+    <string name="nfc_read">Tags read: %1$d · hold another one to read it</string>
+    <string name="nfc_id">Identifier</string>
+    <string name="nfc_technologies">Technologies</string>
+    <string name="nfc_type">Type</string>
+    <string name="nfc_memory">NDEF memory</string>
+    <string name="nfc_memory_value">%1$d bytes · %2$s</string>
+    <string name="nfc_writable">writable</string>
+    <string name="nfc_read_only">read-only</string>
+    <string name="nfc_sectors">sectors</string>
+    <string name="nfc_content">Content (NDEF records)</string>
+    <string name="nfc_no_ndef">No NDEF content on this tag.</string>
+    <string name="nfc_link">Link</string>
+    <string name="nfc_text">Text</string>
+    <string name="nfc_record">Record</string>
+    <string name="nfc_note">Reading only: nothing is written to a tag, links are shown but never opened, and payment cards show only their technology, not their data.</string>
+
+    <!-- Sound spectrum -->
+    <string name="spectrum_listening">Listening…</string>
+    <string name="spectrum_note_value">Nearest note %1$s · %2$s cents</string>
+    <string name="spectrum_note">Bars from bass on the left to treble on the right (40 Hz to 16 kHz). The number is the strongest frequency at the moment.</string>
+
+    <!-- Pedometer -->
+    <string name="pedometer_missing">This phone has neither a step counter nor a motion sensor.</string>
+    <string name="pedometer_steps">steps</string>
+    <string name="pedometer_source_hardware">From the phone’s step counter · since the last reset</string>
+    <string name="pedometer_source_motion_waiting">From the motion sensor, while this screen is open. The phone’s step counter has not reported yet; it often takes a dozen steps.</string>
+    <string name="pedometer_source_motion_only">From the motion sensor, while this screen is open. This phone has no step counter chip.</string>
+    <string name="pedometer_source_motion_no_permission">From the motion sensor, while this screen is open. Allow “Physical activity” to count with the screen off too.</string>
+    <string name="pedometer_distance">Distance</string>
+    <string name="pedometer_pace">Steps / min</string>
+    <string name="pedometer_goal">Daily goal</string>
+    <string name="pedometer_stride">Stride length</string>
+    <string name="pedometer_reset">Reset steps</string>
+    <string name="pedometer_permission_reason">Counting steps needs the “Physical activity” permission. The steps come from the phone’s own sensor and stay on the phone.</string>
+    <string name="pedometer_note">Two sources: the phone’s step counter keeps counting while the app is closed (a restart of the phone starts it again); until it reports, steps are counted from the motion sensor while this screen is open. Distance = steps × stride length.</string>
+
+    <!-- Unit converter -->
+    <string name="units_category">Category</string>
+    <string name="units_value">Value</string>
+    <string name="units_from">From unit</string>
+    <string name="units_hint">Tap a result to copy it.</string>
+    <string name="cat_length">Length</string>
+    <string name="cat_area">Area</string>
+    <string name="cat_volume">Volume</string>
+    <string name="cat_mass">Mass</string>
+    <string name="cat_temperature">Temperature</string>
+    <string name="cat_speed">Speed</string>
+    <string name="cat_pressure">Pressure</string>
+    <string name="cat_energy">Energy</string>
+    <string name="cat_power">Power</string>
+    <string name="cat_time">Time</string>
+    <string name="cat_data">Data</string>
+    <string name="cat_angle">Angle</string>
+</resources>

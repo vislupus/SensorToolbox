@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Language-independent symbols. Not translated. -->
+<resources>
+    <string name="no_value" translatable="false">—</string>
+    <string name="minus" translatable="false">−</string>
+    <string name="plus" translatable="false">+</string>
+    <string name="times" translatable="false">×</string>
+    <string name="unit_db" translatable="false">dB</string>
+    <string name="unit_lux" translatable="false">lx</string>
+    <string name="unit_microtesla" translatable="false">µT</string>
+    <string name="unit_ms2" translatable="false">m/s²</string>
+    <string name="unit_dbm" translatable="false">dBm</string>
+    <string name="unit_fc" translatable="false">fc</string>
+    <string name="unit_ev" translatable="false">EV</string>
+    <string name="unit_wm2" translatable="false">W/m²</string>
+    <string name="unit_ppfd" translatable="false">µmol/m²/s</string>
+    <string name="approx" translatable="false">≈\u0020</string>
+    <string name="morse_unit_value" translatable="false">%1$d ms</string>
+    <string name="wifi_speed_value" translatable="false">%1$d Mbps</string>
+    <string name="wifi_channel_value" translatable="false">%1$d · %2$s GHz · %3$d MHz</string>
+    <string name="axis_x" translatable="false">X</string>
+    <string name="axis_y" translatable="false">Y</string>
+    <string name="axis_z" translatable="false">Z</string>
+    <string name="unit_second" translatable="false">s</string>
+    <string name="unit_meter" translatable="false">m</string>
+    <string name="unit_kilometer" translatable="false">km</string>
+    <string name="unit_mbps" translatable="false">Mbit/s</string>
+    <string name="unit_percent" translatable="false" formatted="false">%</string>
+    <string name="unit_celsius" translatable="false">°C</string>
+    <string name="unit_volt" translatable="false">V</string>
+    <string name="unit_watt" translatable="false">W</string>
+    <string name="unit_milliamp" translatable="false">mA</string>
+    <string name="unit_milliamp_hour" translatable="false">mAh</string>
+    <string name="net_ms_value" translatable="false">%1$s ms</string>
+    <string name="gps_tilt_value" translatable="false">%1$s° / %2$s°</string>
+    <string name="unit_centimeter" translatable="false">cm</string>
+    <string name="spectrum_frequency" translatable="false">%1$s Hz</string>
+    <string name="pedometer_goal_value" translatable="false" formatted="false">%d %%</string>
+    <string name="gps_seconds" translatable="false">%1$d s</string>
+</resources>
